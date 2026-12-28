@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9edff">
+  <title>esilacm🫰🫰</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+
+  <main class="screen" id="loginScreen">
+    <section class="panel login-panel">
+      <div class="mini-heart">💙</div>
+      <p class="eyebrow">A LITTLE BLUE CORNER</p>
+      <h1>esilacm🫰🫰</h1>
+      <p class="subtitle">Devam etmek için giriş yap</p>
+      <form id="loginForm">
+        <label for="username">Kullanıcı adı</label>
+        <div class="input-wrap"><span>✧</span><input id="username" autocomplete="username" placeholder="Kullanıcı adın" required></div>
+        <label for="password">Şifre</label>
+        <div class="input-wrap"><span>♡</span><input id="password" type="password" autocomplete="current-password" placeholder="Şifren" required></div>
+        <button class="primary-btn" type="submit">Giriş Yap <span>→</span></button>
+        <p class="error" id="errorMessage" aria-live="polite"></p>
+      </form>
+      <div class="panel-footer">made with a little blue magic ✦</div>
+    </section>
+  </main>
+
+  <main class="screen hidden" id="homeScreen">
+    <section class="panel home-panel">
+      <div class="top-label"><span class="dot"></span> YOU MADE IT</div>
+      <div class="big-heart heart-one">💙</div>
+      <h2>situationshipneamınakoyum</h2>
+      <p class="home-subtitle">üç küçük mavi kalp, kocaman bir karmaşa</p>
+      <div class="heart-row" aria-label="Üç mavi kalp">
+        <span>💙</span><span>💙</span><span>💙</span>
+      </div>
+      <div class="line-decoration"><i></i><b>✦</b><i></i></div>
+      <p class="tiny-note">blue mood only ♡</p>
+      <button class="logout-btn" id="logoutButton" type="button">Çıkış yap</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
