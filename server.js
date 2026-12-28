@@ -72,6 +72,5 @@ app.get("/style.css", (req, res) => {
 app.get("/script.js", (req, res) => {
   res.sendFile(path.join(__dirname, "script.js"));
 });
-});
 app.use(express.static(__dirname));
 app.listen(PORT, () => console.log(`Blue site running on port ${PORT}`));
